@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00f0ff&height=260&section=header&text=KARAN&fontSize=90&fontColor=ffffff&fontAlignY=40&desc=AI%20%2F%20ML%20%E2%80%A2%20Builder%20%E2%80%A2%20Hackathon%20Grinder&descAlignY=62&descSize=20&animation=twinkling" width="100%"/>
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/banner.svg" alt="Karan - AI and ML builder" width="100%"/>
 
 <a href="https://github.com/Karan-sudo214">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=700&color=00F0FF&center=true&vCenter=true&width=760&lines=%3E+booting+karan.exe+...+%E2%9C%94;%3E+BTech+%E2%80%A2+AI+%26+ML+%E2%80%A2+Year+1;%3E+building+smart+systems+that+solve+real+problems;%3E+hackathons+%E2%80%A2+startups+%E2%80%A2+open+source;%3E+learning.+building.+shipping.+repeat." alt="Typing animation" />
