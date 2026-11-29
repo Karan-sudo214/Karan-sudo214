@@ -1,98 +1,158 @@
-<!-- Karan Madan | GitHub profile -->
-
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Karan Madan — Artificial Intelligence and Machine Learning undergraduate at Delhi Technical Campus, GGSIPU" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00f0ff&height=260&section=header&text=KARAN&fontSize=90&fontColor=ffffff&fontAlignY=40&desc=AI%20%2F%20ML%20%E2%80%A2%20Builder%20%E2%80%A2%20Hackathon%20Grinder&descAlignY=62&descSize=20&animation=twinkling" width="100%"/>
 
-<p>
-  <a href="https://github.com/Karan-sudo214/VahanSathi">VAHANSATHI · SOURCE</a>
-  &nbsp; / &nbsp;
-  <a href="https://vaahansathi-demo-soky.onrender.com">VAHANSATHI · LIVE DEMO</a>
-  &nbsp; / &nbsp;
-  <a href="https://vorynexa.web.app">VORYNEXA · LIVE DEMO</a>
-</p>
+<a href="https://github.com/Karan-sudo214">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=700&color=00F0FF&center=true&vCenter=true&width=760&lines=%3E+booting+karan.exe+...+%E2%9C%94;%3E+BTech+%E2%80%A2+AI+%26+ML+%E2%80%A2+Year+1;%3E+building+smart+systems+that+solve+real+problems;%3E+hackathons+%E2%80%A2+startups+%E2%80%A2+open+source;%3E+learning.+building.+shipping.+repeat." alt="Typing animation" />
+</a>
 
-<img src="./assets/animated-rule.svg" width="100%" alt="" />
+<br/><br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Karan-sudo214&label=PROFILE+VIEWS&color=00f0ff&style=for-the-badge&labelColor=0d1117)
+![Followers](https://img.shields.io/github/followers/Karan-sudo214?style=for-the-badge&logo=github&color=7b2ff7&labelColor=0d1117)
+![Repos](https://img.shields.io/badge/STATUS-BUILDING-00f0ff?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
-## About
+<br/>
 
-I'm **Karan Madan**, a first-year B.Tech undergraduate specialising in **Artificial Intelligence and Machine Learning** at Delhi Technical Campus (GGSIPU).
+## ⚡ `> whoami`
 
-I'm interested in the space where intelligent systems meet practical software engineering. I enjoy building products, solving backend problems and learning by taking ideas from a rough prototype to something people can actually try.
+```ts
+const karan = {
+  role:     "BTech Student — AI & Machine Learning",
+  campus:   "Delhi Technical Campus, Greater Noida",
+  year:     "1st Year",
+  mission:  "Build AI that makes everyday life in India easier",
+  focus:    ["Python", "Machine Learning", "Data Science", "Problem Solving"],
+  loves:    ["Hackathons", "Startup ideas", "Clean UI", "Late-night debugging ☕"],
+  status:   "🟢 Open to collaborate"
+};
+```
 
-At the moment, I'm focused on strengthening my fundamentals in programming, data structures, mathematics and machine learning. I value clear problem-solving, honest engineering and continuous improvement.
+<br/>
 
-## Technology
+## 🛰️ `> currently --active`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
-
-![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=ffffff)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Firebase](https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/VS_Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+| 🔭 Exploring | 🛠️ Building | 🎯 Aiming For |
+|:---:|:---:|:---:|
+| Machine Learning & Data Science | Projects & hackathon prototypes | Winning hackathons 🏆 |
+| Data Structures & Algorithms | Startup & product ideas | Strong open-source profile |
 
 </div>
 
-<p align="center"><sub>Selected tools used in my coursework and projects. I'm actively developing deeper AI and machine learning expertise.</sub></p>
+<br/>
 
-<img src="./assets/animated-rule.svg" width="100%" alt="" />
-
-## Selected projects
-
-### 01 — [VaahanSathi](https://github.com/Karan-sudo214/VahanSathi)
-
-**Your car. Your companion. Book a verified driver.**
-
-A platform that lets car owners book verified professional drivers to drive their own vehicles. The product is designed around trust, transparent pricing and a better experience for both customers and driver partners.
-
-- **Focus:** Full-stack development, backend engineering and a voice-based booking experience.
-- **Source code:** [github.com/Karan-sudo214/VahanSathi](https://github.com/Karan-sudo214/VahanSathi)
-- **Live demo:** [vaahansathi-demo-soky.onrender.com](https://vaahansathi-demo-soky.onrender.com)
-
-### 02 — [Vorynexa](https://vorynexa.web.app)
-
-An AI-assisted placement preparation workspace for engineering students, bringing interview practice, resume feedback and DSA progress into one learning experience.
-
-- **Focus:** AI-enabled learning tools, student experience and product development.
-- **Live demo:** [vorynexa.web.app](https://vorynexa.web.app)
-- **Source code:** Private repository.
-
-### 03 — LifeLoop
-
-A campus-focused project exploring how surplus food in hostels can be made visible and easier to redistribute.
-
-- **Focus:** Problem discovery, application design and social impact.
-- **Source code:** Private academic project.
-
-## Current learning
-
-- Strengthening Python, C and programming fundamentals.
-- Practising data structures, algorithms and mathematical foundations.
-- Building a deeper understanding of core machine learning concepts.
-- Applying new concepts through practical projects and collaboration.
-
-## Beyond the screen
-
-Outside development, I play badminton at state level and enjoy singing. I also earned **2nd place at a hackathon**—an experience that strengthened my teamwork, prioritisation and ability to build under time pressure.
+## 🧠 `> tech_stack --list`
 
 <div align="center">
 
-<img src="./assets/animated-rule.svg" width="100%" alt="" />
+**Languages & Web**
 
-**LEARN WITH INTENT. BUILD WITH PURPOSE.**
+<img src="https://skillicons.dev/icons?i=py,cpp,js,html,css&theme=dark" />
 
-<a href="https://github.com/Karan-sudo214?tab=repositories">Explore my repositories</a>
+**AI / ML & Data**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas,jupyter&theme=dark" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+
+</div>
+
+<br/>
+
+## 📊 `> github --stats`
+
+<div align="center">
+
+<img height="185" src="https://github-readme-stats.vercel.app/api?username=Karan-sudo214&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=7b2ff7&text_color=c9d1d9&ring_color=00f0ff&count_private=true" />
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karan-sudo214&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Karan-sudo214&theme=tokyonight&hide_border=true&background=0d1117&ring=00f0ff&fire=7b2ff7&currStreakLabel=00f0ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Karan-sudo214&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+
+</div>
+
+<br/>
+
+## 📈 `> activity --graph`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Karan-sudo214&bg_color=0d1117&color=00f0ff&line=7b2ff7&point=ffffff&area=true&area_color=7b2ff7&hide_border=true" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🐍 `> snake --eat-contributions`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🗺️ `> roadmap.md`
+
+```diff
++ [x] Start BTech in AI & ML
++ [x] Learn Python fundamentals
++ [x] Join hackathons & competitions
+! [~] Master Data Structures & Algorithms
+! [~] Go deep into Machine Learning
+- [ ] Ship an end-to-end ML project
+- [ ] Win a hackathon 🏆
+- [ ] Contribute to open source
+```
+
+<br/>
+
+<!--
+══════════ OPTIONAL: uncomment and edit when you have real projects ══════════
+
+## 🚀 `> projects --featured`
+
+<div align="center">
+
+<a href="https://github.com/Karan-sudo214/YOUR-REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan-sudo214&repo=YOUR-REPO&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=7b2ff7&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/Karan-sudo214/YOUR-REPO-2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan-sudo214&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=7b2ff7&text_color=c9d1d9" />
+</a>
+
+</div>
+-->
+
+## 📡 `> connect --me`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Karan--sudo214-0d1117?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/Karan-sudo214)
+
+<!-- Uncomment and add your links:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-Say_Hi-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:YOUR-EMAIL@example.com)
+-->
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=7B2FF7&center=true&vCenter=true&width=640&lines=%22The+best+way+to+predict+the+future+is+to+build+it.%22" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:302b63,100:0f0c29&height=140&section=footer" width="100%"/>
 
 </div>
