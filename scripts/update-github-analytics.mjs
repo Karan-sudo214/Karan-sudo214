@@ -57,8 +57,9 @@ function buildSvg({ repos, stars, forks, languages, updatedAt }) {
   } else {
     languageRows = topLanguages.map(([language, bytes], index) => {
       const y = 315 + index * 42;
-      const percent = Math.max(1, Math.round((bytes / totalBytes) * 100));
-      const barWidth = Math.round((percent / 100) * 640);
+      const share = (bytes / totalBytes) * 100;
+      const percent = share.toFixed(1);
+      const barWidth = Math.max(2, Math.round((share / 100) * 640));
       const color = colors[index % colors.length];
       return `
         <text x="70" y="${y}" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">${escapeXml(language)}</text>
@@ -93,7 +94,7 @@ function buildSvg({ repos, stars, forks, languages, updatedAt }) {
 <text x="48" y="91" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">Karan Madan</text>
 <text x="1150" y="58" text-anchor="end" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="14">REFRESHED ${updatedLabel}</text>
 ${cards}
-<text x="48" y="282" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">LANGUAGE DISTRIBUTION</text>
+<text x="48" y="282" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">TOP LANGUAGES · SHARE OF PUBLIC CODE</text>
 ${languageRows}
 <text x="48" y="474" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-size="13">Source: GitHub REST API · Public repositories only · Private repository data is never displayed</text>
 </svg>`;
