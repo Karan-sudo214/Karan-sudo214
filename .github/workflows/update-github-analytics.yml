@@ -20,10 +20,11 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Validate analytics generator
+        run: node --check scripts/update-github-analytics.mjs
+
       - name: Generate dark analytics SVG
         run: node scripts/update-github-analytics.mjs
-        env:
-          GH_TOKEN: ${{ github.token }}
 
       - name: Commit refreshed analytics
         run: |
