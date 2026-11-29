@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="24" viewBox="0 0 1400 24" role="img" aria-label="Subtle animated cyan and violet line">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62d4ca" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#62d4ca"/>
+      <stop offset=".72" stop-color="#8daee8"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 12H1400" stroke="#71839d" stroke-opacity=".22" stroke-width="1"/>
+  <path d="M0 12H1400" stroke="url(#line)" stroke-width="2" stroke-dasharray="190 1210">
+    <animate attributeName="stroke-dashoffset" values="1400;0" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <circle cy="12" r="3" fill="#8fd7d2">
+    <animate attributeName="cx" values="0;1400" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".15;1;.15" dur="9s" repeatCount="indefinite"/>
+  </circle>
+</svg>
