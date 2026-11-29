@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Karan Madan — AI and machine learning student" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Karan Madan — Artificial Intelligence and Machine Learning" />
 
 <p>
   <strong>AI & MACHINE LEARNING UNDERGRADUATE</strong><br/>
@@ -10,91 +10,91 @@
 <p>
   <a href="https://github.com/Karan-sudo214">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Karan-sudo214/VahanSathi">VaahanSathi source</a>
+  <a href="https://github.com/Karan-sudo214/VahanSathi">VaahanSathi repository</a>
   &nbsp;·&nbsp;
-  <a href="https://vaahansathi-demo-soky.onrender.com">VaahanSathi demo</a>
+  <a href="https://vaahansathi-demo-soky.onrender.com">Live product demo</a>
 </p>
 
 </div>
 
 ---
 
-### About
+### A little about me
 
 I'm **Karan Madan**, a first-year B.Tech student specialising in Artificial Intelligence and Machine Learning.
 
-I'm interested in the space where software engineering and AI meet. I like taking an idea, understanding the problem behind it, and building a working version that people can actually try. Most of my learning happens through projects, debugging, research and collaboration.
+I enjoy understanding how things work, building software, and learning by shipping projects. My interests sit at the intersection of **machine learning, backend engineering, and useful product development**. I'm currently strengthening the fundamentals—programming, data structures, mathematics and core ML concepts—while getting hands-on experience with full-stack applications.
 
-Right now, I'm strengthening my programming and machine-learning foundations while building full-stack products.
+I don't believe a project is finished when it runs once. I like testing it, finding what breaks, and making it better.
 
-### Technologies
+### Technical toolkit
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" height="42" alt="C" title="C" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" width="42" height="42" alt="Firebase" title="Firebase" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
+<p>
+  <strong>Languages</strong><br/>
+  <img src="https://img.shields.io/badge/Python-151b2b?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/C-151b2b?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/JavaScript-151b2b?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-151b2b?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+</p>
+<p>
+  <strong>Development</strong><br/>
+  <img src="https://img.shields.io/badge/React-151b2b?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-151b2b?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-151b2b?style=flat-square&logo=express&logoColor=ffffff" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-151b2b?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Firebase-151b2b?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+</p>
+<p>
+  <strong>Tools</strong><br/>
+  <img src="https://img.shields.io/badge/Git-151b2b?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-151b2b?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-151b2b?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code" />
 </p>
 
-<p align="center">
-  <sub>Python · C · JavaScript · TypeScript · React · Node.js · PostgreSQL · Firebase · Git</sub>
-</p>
+<sub>These are the tools I've worked with in projects and coursework; I'm continuing to deepen my foundations in AI and machine learning.</sub>
 
-### Selected projects
+### Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Karan-sudo214/VahanSathi">VaahanSathi</a></h3>
-      <p>A driver-booking platform for people who want a verified professional to drive their own car. The product is designed around trust, clear pricing and a better experience for both customers and driver partners.</p>
-      <p><strong>Built with</strong><br/>React · TypeScript · Node.js · Express · PostgreSQL</p>
-      <p><a href="https://vaahansathi-demo-soky.onrender.com">Open live demo</a></p>
+      <p>A platform for car owners to book verified professional drivers to drive their own vehicles. The product explores trust, transparent pricing and a better experience for both customers and driver partners.</p>
+      <p><strong>Work:</strong> Product development · Full-stack engineering · Voice-based booking experience</p>
+      <p><a href="https://vaahansathi-demo-soky.onrender.com">Visit the live demo ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Vorynexa</h3>
-      <p>An AI-assisted placement-preparation product for engineering students, bringing interview practice, resume feedback and DSA progress into one learning workspace.</p>
-      <p><strong>Focus</strong><br/>AI product design · Interview preparation · Student tools</p>
-      <p><sub>Independent project · Source repository is private</sub></p>
+      <p>An AI-assisted placement preparation concept for engineering students, bringing interview practice, resume feedback and DSA progress into one learning workspace.</p>
+      <p><strong>Focus:</strong> AI-enabled learning tools · Student experience · Product design</p>
+      <sub>Independent project · Source repository is private</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>LifeLoop</h3>
-      <p>A campus-focused food-waste reduction concept exploring how surplus food in hostels can be made visible and easier to redistribute.</p>
-      <p><strong>Focus</strong><br/>Problem solving · Social impact · Application design</p>
-      <p><sub>Academic project · Source repository is private</sub></p>
+      <p>A campus-focused concept exploring how surplus food in hostels can be made visible and easier to redistribute.</p>
+      <p><strong>Focus:</strong> Problem discovery · Application design · Social impact</p>
+      <sub>Academic project · Source repository is private</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>What I'm learning</h3>
-      <p>Machine-learning fundamentals, Python programming, data handling, model evaluation and the engineering practices needed to turn prototypes into dependable applications.</p>
-      <p><strong>Approach</strong><br/>Learn the basics · Build · Test · Improve</p>
+      <h3>What I'm working towards</h3>
+      <p>Building stronger foundations in Python, mathematics, data structures and machine learning, then applying them to practical software and AI projects.</p>
+      <p><strong>My process:</strong> Understand → Build → Test → Iterate</p>
     </td>
   </tr>
 </table>
 
-### Beyond technology
+### Beyond the screen
 
-I have competed in badminton at state level, enjoy singing, and value the discipline and teamwork that come from working towards a shared goal. I also had the opportunity to earn **2nd place at a hackathon**, which made me even more interested in building under real constraints.
+Outside development, I play badminton (state-level competition) and enjoy singing. I also earned **2nd place at a hackathon**—an experience that taught me a lot about teamwork, prioritising under time pressure and turning an idea into a working demo.
 
 ---
 
 <div align="center">
 
-**Curious by nature. Practical in the way I learn.**
+**Always learning. Always building.**
 
-<a href="https://github.com/Karan-sudo214">Explore my repositories</a>
+<a href="https://github.com/Karan-sudo214?tab=repositories">Browse my repositories</a>
 
 </div>
