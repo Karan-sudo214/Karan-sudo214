@@ -12,7 +12,9 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/Karan-sudo214/VahanSathi">VaahanSathi repository</a>
   &nbsp;·&nbsp;
-  <a href="https://vaahansathi-demo-soky.onrender.com">Live product demo</a>
+  <a href="https://vaahansathi-demo-soky.onrender.com">VaahanSathi live demo</a>
+  &nbsp;·&nbsp;
+  <a href="https://vorynexa.web.app">Vorynexa live demo</a>
 </p>
 
 <img src="./assets/animated-rule.svg" width="100%" alt="" />
@@ -52,9 +54,10 @@ I don't believe a project is finished when it runs once. I like testing it, find
       <p><a href="https://vaahansathi-demo-soky.onrender.com">Visit the live demo ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Vorynexa</h3>
+      <h3><a href="https://vorynexa.web.app">Vorynexa</a></h3>
       <p>An AI-assisted placement preparation concept for engineering students, bringing interview practice, resume feedback and DSA progress into one learning workspace.</p>
       <p><strong>Focus:</strong> AI-enabled learning tools · Student experience · Product design</p>
+      <p><a href="https://vorynexa.web.app">Visit the live demo ↗</a></p>
       <sub>Independent project · Source repository is private</sub>
     </td>
   </tr>
