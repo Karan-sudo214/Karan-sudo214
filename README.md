@@ -56,7 +56,7 @@ A platform where car owners can book verified professional drivers to drive thei
 
 <img src="./assets/github-analytics.svg" width="100%" alt="GitHub public repository analytics, including repository count, stars, forks and language distribution" />
 
-<sub>Analytics are generated from GitHub's public REST API and refreshed automatically every Monday. Private repositories are excluded.</sub>
+<sub>Generated from GitHub's public REST API. Refreshes after profile changes and every Monday. Private repositories are excluded.</sub>
 
 </div>
 
