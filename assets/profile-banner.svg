@@ -1,38 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430" role="img" aria-labelledby="title desc">
-<title id="title">Karan Madan — AI and ML Developer</title>
-<desc id="desc">A dark futuristic banner with blue and violet gradients, a neural network motif, and a developer introduction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">Karan Madan | AI and ML Developer Portfolio</title>
+<desc id="desc">A futuristic dark navy portfolio banner with cyan and violet lighting, a neural network illustration, and clear developer typography.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".52" stop-color="#101a3b"/><stop offset="1" stop-color="#190d36"/></linearGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#6366f1"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#2563eb" stop-opacity=".48"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
-  <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".48" stop-color="#0b1530"/><stop offset="1" stop-color="#170d2d"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".52" stop-color="#638bff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+  <radialGradient id="cyanGlow"><stop stop-color="#0891b2" stop-opacity=".32"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+  <radialGradient id="violetGlow"><stop stop-color="#7c3aed" stop-opacity=".28"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#93c5fd" stroke-opacity=".075" stroke-width="1"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<rect width="1500" height="430" rx="26" fill="url(#bg)"/>
-<circle cx="190" cy="40" r="230" fill="url(#glow)" filter="url(#blur)"/>
-<circle cx="1320" cy="380" r="280" fill="#7c3aed" opacity=".16" filter="url(#blur)"/>
-<g stroke="#8b5cf6" stroke-opacity=".12" stroke-width="1">
-  <path d="M0 90H1500M0 170H1500M0 250H1500M0 330H1500"/>
-  <path d="M150 0V430M300 0V430M450 0V430M600 0V430M750 0V430M900 0V430M1050 0V430M1200 0V430M1350 0V430"/>
-</g>
-<g fill="#dbeafe" opacity=".7"><circle cx="100" cy="75" r="2"/><circle cx="270" cy="320" r="2"/><circle cx="420" cy="70" r="1.5"/><circle cx="1080" cy="70" r="2"/><circle cx="1380" cy="130" r="2"/><circle cx="1260" cy="330" r="1.5"/><circle cx="940" cy="360" r="2"/></g>
-<g transform="translate(1150 82)" fill="none" stroke="url(#line)" stroke-width="2.2" opacity=".9">
-  <path d="M35 110L100 35L170 90L240 20M35 110L105 185L170 90L235 175M100 35L105 185M170 90L240 20L235 175"/>
-  <path d="M35 110L170 90L235 175" opacity=".55"/>
-  <g fill="#111b3c" stroke="#67e8f9"><circle cx="35" cy="110" r="11"/><circle cx="100" cy="35" r="11"/><circle cx="105" cy="185" r="11"/><circle cx="170" cy="90" r="14"/><circle cx="240" cy="20" r="11"/><circle cx="235" cy="175" r="11"/></g>
-  <g fill="#a5f3fc" stroke="none"><circle cx="35" cy="110" r="3"/><circle cx="100" cy="35" r="3"/><circle cx="105" cy="185" r="3"/><circle cx="170" cy="90" r="4"/><circle cx="240" cy="20" r="3"/><circle cx="235" cy="175" r="3"/></g>
-</g>
-<g transform="translate(88 86)">
-  <text x="0" y="0" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="22" letter-spacing="5" font-weight="600">DEVELOPER PORTFOLIO</text>
-  <text x="0" y="105" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="750">KARAN <tspan fill="#a78bfa">MADAN</tspan></text>
-  <rect x="2" y="132" width="550" height="4" rx="2" fill="url(#line)"/>
-  <text x="0" y="190" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="600">AI &amp; ML Student  |  Developer  |  Builder</text>
-  <text x="0" y="246" fill="#93c5fd" font-family="Segoe UI,Arial,sans-serif" font-size="23">Building ideas into useful technology.</text>
-  <g transform="translate(0 285)" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">
-    <rect width="205" height="42" rx="21" fill="#172554" stroke="#3b82f6"/><text x="102" y="27" text-anchor="middle" fill="#bfdbfe">ARTIFICIAL INTELLIGENCE</text>
-    <rect x="220" width="165" height="42" rx="21" fill="#2e1065" stroke="#8b5cf6"/><text x="302" y="27" text-anchor="middle" fill="#ddd6fe">BACKEND DEVELOPMENT</text>
-    <rect x="400" width="160" height="42" rx="21" fill="#083344" stroke="#06b6d4"/><text x="480" y="27" text-anchor="middle" fill="#a5f3fc">MACHINE LEARNING</text>
+<rect width="1600" height="500" rx="30" fill="url(#bg)"/>
+<rect width="1600" height="500" rx="30" fill="url(#grid)"/>
+<ellipse cx="230" cy="40" rx="420" ry="260" fill="url(#cyanGlow)"/>
+<ellipse cx="1420" cy="430" rx="430" ry="300" fill="url(#violetGlow)"/>
+<path d="M0 420C330 330 490 500 820 410S1310 300 1600 390" fill="none" stroke="url(#accent)" stroke-opacity=".18" stroke-width="2"/>
+<g transform="translate(1120 82)">
+  <circle cx="190" cy="160" r="150" fill="none" stroke="#64748b" stroke-opacity=".18" stroke-dasharray="5 12"/>
+  <circle cx="190" cy="160" r="112" fill="none" stroke="#38bdf8" stroke-opacity=".24" stroke-dasharray="3 9"/>
+  <g stroke="url(#accent)" stroke-width="2.5" fill="none" opacity=".88">
+    <path d="M50 170L130 65L235 88L320 25M50 170L135 270L235 88L315 265M130 65L135 270M235 88L320 25M235 88L315 265M50 170L235 88"/>
+    <path d="M130 65L320 25L315 265" opacity=".38"/>
   </g>
+  <g fill="#0b1732" stroke="#67e8f9" stroke-width="2.5">
+    <circle cx="50" cy="170" r="13"/><circle cx="130" cy="65" r="13"/><circle cx="135" cy="270" r="13"/>
+    <circle cx="235" cy="88" r="18" stroke="#c4b5fd"/><circle cx="320" cy="25" r="13"/><circle cx="315" cy="265" r="13"/>
+  </g>
+  <g fill="#a5f3fc"><circle cx="50" cy="170" r="4"/><circle cx="130" cy="65" r="4"/><circle cx="135" cy="270" r="4"/><circle cx="320" cy="25" r="4"/><circle cx="315" cy="265" r="4"/></g>
+  <circle cx="235" cy="88" r="5" fill="#ddd6fe"/>
+  <circle cx="235" cy="88" r="28" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
 </g>
-<path d="M28 405H1472" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+  <text x="105" y="100" fill="#7dd3fc" font-size="20" font-weight="700" letter-spacing="6">DEVELOPER PORTFOLIO  /  2026</text>
+  <text x="100" y="218" fill="#f8fafc" font-size="94" font-weight="800" letter-spacing="-2">KARAN</text>
+  <text x="100" y="315" fill="#a78bfa" font-size="94" font-weight="800" letter-spacing="-2">MADAN</text>
+  <rect x="105" y="345" width="570" height="4" rx="2" fill="url(#accent)"/>
+  <text x="105" y="393" fill="#e2e8f0" font-size="27" font-weight="600" letter-spacing=".6">AI &amp; ML STUDENT  ·  DEVELOPER  ·  BUILDER</text>
+  <text x="105" y="435" fill="#93c5fd" font-size="21" font-weight="400">Building ideas into useful technology.</text>
+</g>
+<g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+  <rect x="105" y="458" width="190" height="30" rx="15" fill="#102747" stroke="#2563eb"/><text x="200" y="478" fill="#bfdbfe" text-anchor="middle">ARTIFICIAL INTELLIGENCE</text>
+  <rect x="307" y="458" width="180" height="30" rx="15" fill="#211542" stroke="#8b5cf6"/><text x="397" y="478" fill="#ddd6fe" text-anchor="middle">BACKEND DEVELOPMENT</text>
+  <rect x="499" y="458" width="180" height="30" rx="15" fill="#0b2934" stroke="#0891b2"/><text x="589" y="478" fill="#a5f3fc" text-anchor="middle">MACHINE LEARNING</text>
+</g>
+<path d="M30 18H1570V482H30Z" fill="none" stroke="url(#accent)" stroke-opacity=".32" stroke-width="1.5" rx="28"/>
 </svg>
