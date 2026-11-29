@@ -1,56 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
-  <title id="title">Karan Madan — AI and Machine Learning</title>
-  <desc id="desc">A dark, restrained technical portfolio banner with editorial typography, a subtle animated accent line and a geometric monogram.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">Karan Madan — AI and Machine Learning Portfolio</title>
+  <desc id="desc">A custom dark graphite portfolio banner with restrained cyan and violet accents, editorial typography and a geometric KM monogram.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070b12"/>
-      <stop offset=".55" stop-color="#0b1421"/>
-      <stop offset="1" stop-color="#111326"/>
+      <stop offset=".58" stop-color="#0b1422"/>
+      <stop offset="1" stop-color="#111329"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#63d5cc"/>
-      <stop offset=".5" stop-color="#8daee8"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#55d6c2"/>
+      <stop offset=".55" stop-color="#66bde8"/>
+      <stop offset="1" stop-color="#9b8cff"/>
     </linearGradient>
-    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
-      <path d="M64 0H0V64" fill="none" stroke="#a9bdd4" stroke-opacity=".045"/>
+    <radialGradient id="glow" cx="78%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#243c62" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#0b1422" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#9bb0c8" stroke-opacity=".055" stroke-width="1"/>
     </pattern>
-    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="7"/>
-    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
   </defs>
 
-  <rect width="1600" height="460" rx="20" fill="url(#bg)"/>
-  <rect width="1600" height="460" rx="20" fill="url(#grid)"/>
-  <path d="M0 405H1600" stroke="#8da2bd" stroke-opacity=".14"/>
-  <path d="M96 88H1504" stroke="#8da2bd" stroke-opacity=".13"/>
-  <path d="M96 88H290" stroke="url(#accent)" stroke-width="3">
-    <animate attributeName="stroke-dasharray" values="0 194;194 0;0 194" dur="8s" repeatCount="indefinite"/>
-  </path>
-  <circle cx="290" cy="88" r="4" fill="#8fd7d2">
-    <animate attributeName="opacity" values=".35;1;.35" dur="3.6s" repeatCount="indefinite"/>
-  </circle>
-
+  <rect width="1600" height="500" rx="22" fill="url(#bg)"/>
+  <rect width="1600" height="500" rx="22" fill="url(#glow)"/>
+  <rect width="1600" height="500" rx="22" fill="url(#grid)"/>
+  <circle cx="1275" cy="245" r="150" fill="#4c78a8" opacity=".08" filter="url(#blur)"/>
+  <path d="M88 94H1512" stroke="#9aacc2" stroke-opacity=".16"/>
+  <path d="M88 94H330" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="330" cy="94" r="4" fill="#69d8cb"/>
+  
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="96" y="62" fill="#9aadc3" font-size="14" font-weight="600" letter-spacing="4">ENGINEERING PORTFOLIO  /  2026</text>
-    <text x="92" y="218" fill="#f1f5f9" font-size="100" font-weight="700" letter-spacing="-5">KARAN MADAN</text>
-    <text x="100" y="276" fill="#8fd7d2" font-size="22" font-weight="600" letter-spacing="2.5">ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</text>
-    <text x="100" y="328" fill="#aebdd0" font-size="21">Student · Developer · Curious problem solver</text>
-    <text x="100" y="432" fill="#71839d" font-size="13" letter-spacing="2">DELHI TECHNICAL CAMPUS  ·  GGSIPU</text>
-    <text x="1500" y="432" text-anchor="end" fill="#71839d" font-size="13" letter-spacing="2">LEARN / BUILD / REFINE</text>
+    <text x="92" y="68" fill="#91a4bc" font-size="14" font-weight="600" letter-spacing="4">PERSONAL PORTFOLIO  /  2026</text>
+    <text x="88" y="236" fill="#f4f7fb" font-size="104" font-weight="700" letter-spacing="-5">KARAN MADAN</text>
+    <text x="96" y="294" fill="#8bd9d0" font-size="22" font-weight="600" letter-spacing="3">ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</text>
+    <text x="96" y="346" fill="#b0bfd0" font-size="21">B.Tech undergraduate  ·  Developer  ·  Curious problem solver</text>
+    <text x="96" y="454" fill="#7e91a9" font-size="13" font-weight="600" letter-spacing="2.5">DELHI TECHNICAL CAMPUS  /  GGSIPU</text>
+    <text x="1508" y="454" text-anchor="end" fill="#7e91a9" font-size="13" font-weight="600" letter-spacing="2.5">LEARN  ·  BUILD  ·  REFINE</text>
   </g>
 
-  <g transform="translate(1260 142)">
-    <rect x="0" y="0" width="224" height="224" rx="8" fill="#0d1929" fill-opacity=".76" stroke="#526984" stroke-opacity=".65"/>
-    <rect x="12" y="12" width="200" height="200" rx="4" fill="none" stroke="url(#accent)" stroke-opacity=".5"/>
-    <path d="M34 174V54H62L112 118L162 54H190V174" fill="none" stroke="#dce7f2" stroke-opacity=".12" stroke-width="2"/>
-    <text x="112" y="145" text-anchor="middle" fill="#eaf1f8" font-family="Georgia, Times New Roman, serif" font-size="78" font-weight="700" letter-spacing="-5">KM</text>
-    <text x="112" y="188" text-anchor="middle" fill="#8fd7d2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3">AI / ML</text>
-    <circle cx="112" cy="112" r="104" fill="none" stroke="#8fd7d2" stroke-opacity=".08">
-      <animate attributeName="r" values="100;106;100" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="stroke-opacity" values=".04;.18;.04" dur="7s" repeatCount="indefinite"/>
-    </circle>
+  <g transform="translate(1210 142)">
+    <circle cx="150" cy="150" r="136" fill="none" stroke="#7893b4" stroke-opacity=".22"/>
+    <circle cx="150" cy="150" r="118" fill="none" stroke="url(#accent)" stroke-opacity=".48" stroke-dasharray="2 10"/>
+    <path d="M54 222V78H83L150 165L217 78H246V222" fill="none" stroke="#c7d7e8" stroke-opacity=".14" stroke-width="2"/>
+    <rect x="42" y="42" width="216" height="216" rx="12" fill="#0b1524" fill-opacity=".84" stroke="#627b9b" stroke-opacity=".62"/>
+    <rect x="54" y="54" width="192" height="192" rx="7" fill="none" stroke="url(#accent)" stroke-opacity=".42"/>
+    <text x="150" y="164" text-anchor="middle" fill="#eef4fb" font-family="Georgia, Times New Roman, serif" font-size="86" font-weight="700" letter-spacing="-7">KM</text>
+    <text x="150" y="207" text-anchor="middle" fill="#8bd9d0" font-size="12" font-weight="600" letter-spacing="4">AI / ML</text>
   </g>
-
-  <rect x="1" y="1" width="1598" height="458" rx="19" fill="none" stroke="#92a8c5" stroke-opacity=".22"/>
+  <rect x="1" y="1" width="1598" height="498" rx="21" fill="none" stroke="#9eb2cb" stroke-opacity=".2"/>
 </svg>
