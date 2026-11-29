@@ -15,9 +15,9 @@
   <a href="https://vaahansathi-demo-soky.onrender.com">Live product demo</a>
 </p>
 
-</div>
+<img src="./assets/animated-rule.svg" width="100%" alt="" />
 
----
+</div>
 
 ### A little about me
 
@@ -27,31 +27,19 @@ I enjoy understanding how things work, building software, and learning by shippi
 
 I don't believe a project is finished when it runs once. I like testing it, finding what breaks, and making it better.
 
-### Technical toolkit
+### Technologies
 
-<p>
-  <strong>Languages</strong><br/>
-  <img src="https://img.shields.io/badge/Python-151b2b?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/C-151b2b?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/JavaScript-151b2b?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-151b2b?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,js,ts&theme=dark" alt="Python, C, JavaScript and TypeScript" />
 </p>
-<p>
-  <strong>Development</strong><br/>
-  <img src="https://img.shields.io/badge/React-151b2b?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-151b2b?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-151b2b?style=flat-square&logo=express&logoColor=ffffff" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-151b2b?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Firebase-151b2b?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,firebase&theme=dark" alt="React, Node.js, Express, PostgreSQL and Firebase" />
 </p>
-<p>
-  <strong>Tools</strong><br/>
-  <img src="https://img.shields.io/badge/Git-151b2b?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-151b2b?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-151b2b?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="Visual Studio Code" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code" />
 </p>
 
-<sub>These are the tools I've worked with in projects and coursework; I'm continuing to deepen my foundations in AI and machine learning.</sub>
+<p align="center"><sub>Tools I've used in coursework and projects. I'm continuing to deepen my foundations in AI and machine learning.</sub></p>
 
 ### Selected work
 
@@ -89,9 +77,9 @@ I don't believe a project is finished when it runs once. I like testing it, find
 
 Outside development, I play badminton (state-level competition) and enjoy singing. I also earned **2nd place at a hackathon**—an experience that taught me a lot about teamwork, prioritising under time pressure and turning an idea into a working demo.
 
----
-
 <div align="center">
+
+<img src="./assets/animated-rule.svg" width="100%" alt="" />
 
 **Always learning. Always building.**
 
