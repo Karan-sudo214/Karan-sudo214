@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated dark header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:312E81&height=220&section=header&text=KARAN%20MADAN&fontSize=48&fontColor=EAF2FF&fontAlignY=38&desc=AI%20%26%20ML%20STUDENT%20%7C%20DEVELOPER%20%7C%20BUILDER&descSize=16&descAlignY=58&animation=fadeIn" />
+<!-- Custom dark hybrid banner -->
+<img width="100%" src="./assets/profile-banner.svg" alt="Karan Madan — AI and ML Student, Developer and Builder" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=Building+useful+things+with+technology;Exploring+AI%2C+ML+%26+backend+engineering;Turning+ideas+into+working+projects;Always+learning.+Always+building." alt="Typing introduction" />
