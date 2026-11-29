@@ -1,46 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
   <title id="title">Karan Madan — AI and Machine Learning</title>
-  <desc id="desc">A restrained, typographic dark portfolio banner with a fine grid, editorial lettering and a custom KM monogram.</desc>
+  <desc id="desc">A dark, restrained technical portfolio banner with editorial typography, a subtle animated accent line and a geometric monogram.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080c14"/>
-      <stop offset=".58" stop-color="#0b1422"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b12"/>
+      <stop offset=".55" stop-color="#0b1421"/>
       <stop offset="1" stop-color="#111326"/>
     </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#55d6d0"/>
-      <stop offset=".52" stop-color="#86a9e8"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63d5cc"/>
+      <stop offset=".5" stop-color="#8daee8"/>
       <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
-      <path d="M56 0H0V56" fill="none" stroke="#a8b8cc" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#a9bdd4" stroke-opacity=".045"/>
     </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
   </defs>
 
-  <rect width="1600" height="440" rx="22" fill="url(#background)"/>
-  <rect width="1600" height="440" rx="22" fill="url(#grid)"/>
-  <path d="M0 386H1600" stroke="#8da2bd" stroke-opacity=".13"/>
-  <path d="M96 76H276" stroke="url(#rule)" stroke-width="3"/>
-  <path d="M96 76H1520" stroke="#8da2bd" stroke-opacity=".12" stroke-width="1"/>
+  <rect width="1600" height="460" rx="20" fill="url(#bg)"/>
+  <rect width="1600" height="460" rx="20" fill="url(#grid)"/>
+  <path d="M0 405H1600" stroke="#8da2bd" stroke-opacity=".14"/>
+  <path d="M96 88H1504" stroke="#8da2bd" stroke-opacity=".13"/>
+  <path d="M96 88H290" stroke="url(#accent)" stroke-width="3">
+    <animate attributeName="stroke-dasharray" values="0 194;194 0;0 194" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="290" cy="88" r="4" fill="#8fd7d2">
+    <animate attributeName="opacity" values=".35;1;.35" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
 
   <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="96" y="58" fill="#aabbd0" font-size="15" font-weight="600" letter-spacing="4">PORTFOLIO  /  2026</text>
-
-    <text x="92" y="204" fill="#f2f5f9" font-size="92" font-weight="700" letter-spacing="-4">KARAN MADAN</text>
-    <text x="100" y="260" fill="#8fd7d2" font-size="23" font-weight="600" letter-spacing="2.4">ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</text>
-    <text x="100" y="311" fill="#aebdd0" font-size="21" font-weight="400">Student. Developer. Building through curiosity and practice.</text>
-
-    <text x="100" y="410" fill="#71839d" font-size="14" letter-spacing="2.1">DELHI TECHNICAL CAMPUS  ·  GGSIPU</text>
-    <text x="1498" y="410" text-anchor="end" fill="#71839d" font-size="14" letter-spacing="2">LEARN / BUILD / REFINE</text>
+    <text x="96" y="62" fill="#9aadc3" font-size="14" font-weight="600" letter-spacing="4">ENGINEERING PORTFOLIO  /  2026</text>
+    <text x="92" y="218" fill="#f1f5f9" font-size="100" font-weight="700" letter-spacing="-5">KARAN MADAN</text>
+    <text x="100" y="276" fill="#8fd7d2" font-size="22" font-weight="600" letter-spacing="2.5">ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</text>
+    <text x="100" y="328" fill="#aebdd0" font-size="21">Student · Developer · Curious problem solver</text>
+    <text x="100" y="432" fill="#71839d" font-size="13" letter-spacing="2">DELHI TECHNICAL CAMPUS  ·  GGSIPU</text>
+    <text x="1500" y="432" text-anchor="end" fill="#71839d" font-size="13" letter-spacing="2">LEARN / BUILD / REFINE</text>
   </g>
 
-  <g transform="translate(1264 126)">
-    <rect x="0" y="0" width="220" height="220" rx="8" fill="#0d1929" fill-opacity=".72" stroke="#526984" stroke-opacity=".58"/>
-    <rect x="12" y="12" width="196" height="196" rx="4" fill="none" stroke="url(#rule)" stroke-opacity=".46"/>
-    <path d="M26 164V56H52L110 128L168 56H194V164" fill="none" stroke="#dce7f2" stroke-opacity=".15" stroke-width="2"/>
-    <text x="110" y="139" text-anchor="middle" fill="#eaf1f8" font-family="Georgia, Times New Roman, serif" font-size="76" font-weight="700" letter-spacing="-5">KM</text>
-    <text x="110" y="183" text-anchor="middle" fill="#8fd7d2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3">AI / ML</text>
+  <g transform="translate(1260 142)">
+    <rect x="0" y="0" width="224" height="224" rx="8" fill="#0d1929" fill-opacity=".76" stroke="#526984" stroke-opacity=".65"/>
+    <rect x="12" y="12" width="200" height="200" rx="4" fill="none" stroke="url(#accent)" stroke-opacity=".5"/>
+    <path d="M34 174V54H62L112 118L162 54H190V174" fill="none" stroke="#dce7f2" stroke-opacity=".12" stroke-width="2"/>
+    <text x="112" y="145" text-anchor="middle" fill="#eaf1f8" font-family="Georgia, Times New Roman, serif" font-size="78" font-weight="700" letter-spacing="-5">KM</text>
+    <text x="112" y="188" text-anchor="middle" fill="#8fd7d2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3">AI / ML</text>
+    <circle cx="112" cy="112" r="104" fill="none" stroke="#8fd7d2" stroke-opacity=".08">
+      <animate attributeName="r" values="100;106;100" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".04;.18;.04" dur="7s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <rect x="1" y="1" width="1598" height="438" rx="21" fill="none" stroke="#92a8c5" stroke-opacity=".22"/>
+  <rect x="1" y="1" width="1598" height="458" rx="19" fill="none" stroke="#92a8c5" stroke-opacity=".22"/>
 </svg>
