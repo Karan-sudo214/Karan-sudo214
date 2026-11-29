@@ -6,7 +6,6 @@ const API_HEADERS = {
   Accept: "application/vnd.github+json",
   "X-GitHub-Api-Version": "2022-11-28",
   "User-Agent": "Karan-GitHub-Profile-Analytics",
-  ...(process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}),
 };
 
 async function fetchJson(url) {
