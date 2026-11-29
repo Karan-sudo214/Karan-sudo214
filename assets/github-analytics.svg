@@ -37,23 +37,23 @@
         <text x="24" y="38" fill="#91a4c3" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">PUBLIC FORKS</text>
         <text x="24" y="88" fill="#f1f5f9" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">0</text>
       </g>
-<text x="48" y="282" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">LANGUAGE DISTRIBUTION</text>
+<text x="48" y="282" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">TOP LANGUAGES · SHARE OF PUBLIC CODE</text>
 
         <text x="70" y="315" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">TypeScript</text>
         <rect x="270" y="298" width="640" height="12" rx="6" fill="#17243b"/>
         <rect x="270" y="298" width="282" height="12" rx="6" fill="#22d3ee"/>
-        <text x="940" y="315" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">44%</text>
+        <text x="940" y="315" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">44.0%</text>
         <text x="70" y="357" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">JavaScript</text>
         <rect x="270" y="340" width="640" height="12" rx="6" fill="#17243b"/>
-        <rect x="270" y="340" width="230" height="12" rx="6" fill="#818cf8"/>
-        <text x="940" y="357" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">36%</text>
+        <rect x="270" y="340" width="231" height="12" rx="6" fill="#818cf8"/>
+        <text x="940" y="357" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">36.0%</text>
         <text x="70" y="399" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">CSS</text>
         <rect x="270" y="382" width="640" height="12" rx="6" fill="#17243b"/>
-        <rect x="270" y="382" width="128" height="12" rx="6" fill="#c084fc"/>
-        <text x="940" y="399" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">20%</text>
+        <rect x="270" y="382" width="127" height="12" rx="6" fill="#c084fc"/>
+        <text x="940" y="399" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">19.9%</text>
         <text x="70" y="441" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600">HTML</text>
         <rect x="270" y="424" width="640" height="12" rx="6" fill="#17243b"/>
-        <rect x="270" y="424" width="6" height="12" rx="6" fill="#34d399"/>
-        <text x="940" y="441" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">1%</text>
+        <rect x="270" y="424" width="2" height="12" rx="6" fill="#34d399"/>
+        <text x="940" y="441" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="16">0.1%</text>
 <text x="48" y="474" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-size="13">Source: GitHub REST API · Public repositories only · Private repository data is never displayed</text>
 </svg>
