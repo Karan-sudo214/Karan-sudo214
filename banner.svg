@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04050d"/><stop offset=".6" stop-color="#0b0a24"/><stop offset="1" stop-color="#07162a"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f0ff"/><stop offset=".55" stop-color="#7b6bff"/><stop offset="1" stop-color="#ff3df0"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#00f0ff" stop-opacity=".16"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="o"><stop offset="0" stop-color="#7b2ff7" stop-opacity=".5"/><stop offset="1" stop-color="#7b2ff7" stop-opacity="0"/></radialGradient>
+<radialGradient id="q"><stop offset="0" stop-color="#00f0ff" stop-opacity=".3"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity=".07"/></pattern>
+<filter id="f" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath>
+<style>.n{fill:#06081a;stroke:#00f0ff;stroke-width:2}.m{stroke:#ff3df0}.l{stroke:#00f0ff;stroke-opacity:.22;fill:none}.k{stroke:#00f0ff;stroke-width:2;fill:none;stroke-dasharray:14 80}.c{fill:none;stroke:#00f0ff;stroke-width:2.5;stroke-linecap:round}.f{font-family:'Courier New',monospace}</style>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="url(#g)"/><rect width="1200" height="320" fill="url(#p)"/>
+<circle cx="180" cy="60" r="260" fill="url(#o)"><animate attributeName="cx" values="180;270;180" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="1060" cy="280" r="300" fill="url(#q)"/>
+<path class="l" d="M850 90L945 65M850 90L945 125M850 160L945 125M850 160L945 195M850 230L945 195M850 230L945 255M945 65L1040 90M945 65L1040 160M945 125L1040 160M945 125L1040 230M945 195L1040 230M945 195L1040 90M945 255L1040 90M945 255L1040 160M1040 90L1130 125M1040 90L1130 195M1040 160L1130 195M1040 160L1130 125M1040 230L1130 125M1040 230L1130 195"/>
+<path class="k" d="M850 160L945 125L1040 230L1130 125"><animate attributeName="stroke-dashoffset" values="94;0" dur="2.2s" repeatCount="indefinite"/></path>
+<path class="k" d="M850 90L945 125L1040 160L1130 195"><animate attributeName="stroke-dashoffset" values="94;0" dur="2.9s" repeatCount="indefinite"/></path>
+<path class="k" d="M850 230L945 195L1040 90L1130 125"><animate attributeName="stroke-dashoffset" values="94;0" dur="3.6s" repeatCount="indefinite"/></path>
+<g>
+<circle class="n m" cx="850" cy="90" r="7"><animate attributeName="r" values="6;9;6" dur="2s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="850" cy="160" r="7"><animate attributeName="r" values="6;9;6" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="850" cy="230" r="7"><animate attributeName="r" values="6;9;6" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle class="n m" cx="945" cy="65" r="7"><animate attributeName="r" values="6;9;6" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="945" cy="125" r="7"><animate attributeName="r" values="6;9;6" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="945" cy="195" r="7"><animate attributeName="r" values="6;9;6" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle class="n m" cx="945" cy="255" r="7"><animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="1040" cy="90" r="7"><animate attributeName="r" values="6;9;6" dur="2.1s" repeatCount="indefinite"/></circle>
+<circle class="n m" cx="1040" cy="160" r="7"><animate attributeName="r" values="6;9;6" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="1040" cy="230" r="7"><animate attributeName="r" values="6;9;6" dur="3.1s" repeatCount="indefinite"/></circle>
+<circle class="n" cx="1130" cy="125" r="7"><animate attributeName="r" values="6;9;6" dur="2.3s" repeatCount="indefinite"/></circle>
+<circle class="n m" cx="1130" cy="195" r="7"><animate attributeName="r" values="6;9;6" dur="2.9s" repeatCount="indefinite"/></circle>
+</g>
+<rect y="-80" width="1200" height="80" fill="url(#s)"><animate attributeName="y" values="-80;320" dur="5s" repeatCount="indefinite"/></rect>
+<path class="c" d="M24 58V24H58M1176 58V24H1142M24 262V296H58M1176 262V296H1142"/>
+<text class="f" x="72" y="76" font-size="15" letter-spacing="5" fill="#00f0ff">// WELCOME TO MY PROFILE</text>
+<text x="68" y="178" font-family="'Segoe UI',Arial,sans-serif" font-weight="900" font-size="112" letter-spacing="14" fill="url(#t)" filter="url(#f)">KARAN</text>
+<rect x="72" y="198" width="560" height="3" rx="1.5" fill="#00f0ff" opacity=".8"><animate attributeName="width" values="120;560;120" dur="6s" repeatCount="indefinite"/></rect>
+<text class="f" x="72" y="236" font-size="19" letter-spacing="4" fill="#a9b8ff">AI / ML ENGINEER  &#8226;  BUILDER  &#8226;  HACKATHON GRINDER</text>
+<circle cx="80" cy="274" r="5" fill="#2dff8a"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text class="f" x="96" y="279" font-size="14" letter-spacing="3" fill="#7e8fb8">SYSTEM ONLINE  |  BTECH AI &amp; ML  |  DELHI TECHNICAL CAMPUS_</text>
+</g>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#00f0ff" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>
