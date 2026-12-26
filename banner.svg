@@ -1,38 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b17"/><stop offset=".55" stop-color="#10152b"/><stop offset="1" stop-color="#071c2a"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75f5ff"/><stop offset=".5" stop-color="#43b8ff"/><stop offset="1" stop-color="#9b83ff"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#00d9ff" stop-opacity=".25"/><stop offset="1" stop-color="#00d9ff" stop-opacity="0"/></radialGradient>
- <radialGradient id="orb" cx="35%" cy="25%"><stop stop-color="#d7fbff"/><stop offset=".18" stop-color="#67eaff"/><stop offset=".48" stop-color="#2784c7"/><stop offset=".78" stop-color="#283c82"/><stop offset="1" stop-color="#11152e"/></radialGradient>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8bdfff" stroke-opacity=".08"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
- <clipPath id="clip"><rect width="1200" height="380" rx="22"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".52" stop-color="#10172d"/><stop offset="1" stop-color="#071e2b"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a4fbff"/><stop offset=".45" stop-color="#55d9f4"/><stop offset="1" stop-color="#a28cff"/></linearGradient>
+ <radialGradient id="orb" cx="32%" cy="24%"><stop stop-color="#efffff"/><stop offset=".16" stop-color="#8bf4ff"/><stop offset=".43" stop-color="#328dc8"/><stop offset=".76" stop-color="#263c83"/><stop offset="1" stop-color="#10152c"/></radialGradient>
+ <radialGradient id="halo"><stop stop-color="#18dafa" stop-opacity=".26"/><stop offset="1" stop-color="#18dafa" stop-opacity="0"/></radialGradient>
+ <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8cecff" stroke-opacity=".075"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <clipPath id="clip"><rect width="1200" height="390" rx="24"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
- <rect width="1200" height="380" fill="url(#bg)"/><rect width="1200" height="380" fill="url(#grid)"/>
- <circle cx="950" cy="180" r="280" fill="url(#glow)"/><circle cx="160" cy="360" r="220" fill="#6647ff" opacity=".13" filter="url(#blur)"/>
- <path d="M0 310 C220 250 340 390 560 300 S920 220 1200 285" fill="none" stroke="#5bdfff" stroke-opacity=".12" stroke-width="1.5"/>
- <g transform="translate(930 184)">
-  <ellipse rx="154" ry="49" transform="rotate(-25)" fill="none" stroke="#72eaff" stroke-opacity=".65" stroke-width="2"/>
-  <ellipse rx="154" ry="49" transform="rotate(55)" fill="none" stroke="#9a85ff" stroke-opacity=".55" stroke-width="2"/>
-  <ellipse rx="154" ry="49" transform="rotate(115)" fill="none" stroke="#72eaff" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle r="103" fill="url(#orb)" stroke="#b6f6ff" stroke-opacity=".6" stroke-width="1.5"/>
-  <path d="M-70 -34 Q-12 -112 61 -58" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="-38" cy="-45" r="10" fill="#fff" opacity=".55"/>
-  <circle cx="120" cy="-58" r="7" fill="#a5f5ff"/><circle cx="-128" cy="56" r="5" fill="#b7a5ff"/>
- </g>
+ <rect width="1200" height="390" fill="url(#bg)"/><rect width="1200" height="390" fill="url(#grid)"/>
+ <circle cx="960" cy="190" r="270" fill="url(#halo)"/><circle cx="170" cy="390" r="220" fill="#7057ff" opacity=".13" filter="url(#blur)"/>
+ <path d="M0 320C220 260 340 390 560 310S940 230 1200 290" fill="none" stroke="#65eaff" stroke-opacity=".14" stroke-width="1.5"/>
  <g font-family="Segoe UI,Arial,sans-serif">
-  <text x="74" y="72" fill="#83eaff" font-size="14" letter-spacing="5">PORTFOLIO / 2026</text>
-  <text x="68" y="174" fill="#f3f7ff" font-size="78" font-weight="800" letter-spacing="2">KARAN MADAN</text>
-  <text x="74" y="218" fill="url(#cyan)" font-size="24" font-weight="600" letter-spacing="2">AI &amp; MACHINE LEARNING STUDENT</text>
-  <text x="74" y="258" fill="#aab8d2" font-size="18" letter-spacing="1">Building useful products at the intersection of code and ideas.</text>
-  <g transform="translate(74 302)">
-   <rect width="136" height="34" rx="17" fill="#10283a" stroke="#54dcf4" stroke-opacity=".6"/><text x="68" y="22" text-anchor="middle" fill="#a7f4ff" font-size="12" letter-spacing="1.2">DEVELOPER</text>
-   <rect x="148" width="142" height="34" rx="17" fill="#211d40" stroke="#9a85ff" stroke-opacity=".65"/><text x="219" y="22" text-anchor="middle" fill="#c7baff" font-size="12" letter-spacing="1.2">BUILDER</text>
-   <rect x="302" width="166" height="34" rx="17" fill="#122c2b" stroke="#6be6b0" stroke-opacity=".6"/><text x="385" y="22" text-anchor="middle" fill="#a8f4d1" font-size="12" letter-spacing="1.2">HACKATHON ENTHUSIAST</text>
+  <text x="76" y="76" fill="#85eaf8" font-size="14" letter-spacing="5">PORTFOLIO  /  2026</text>
+  <text x="70" y="174" fill="#f4f8ff" font-size="78" font-weight="800" letter-spacing="1.5">KARAN MADAN</text>
+  <text x="76" y="220" fill="url(#cyan)" font-size="24" font-weight="650" letter-spacing="2">AI &amp; MACHINE LEARNING STUDENT</text>
+  <text x="76" y="260" fill="#aab9d2" font-size="18" letter-spacing=".5">Building useful products at the intersection of code and ideas.</text>
+  <g transform="translate(76 302)">
+   <rect width="136" height="36" rx="18" fill="#10283a" stroke="#54dcf4" stroke-opacity=".7"/><text x="68" y="23" text-anchor="middle" fill="#b5f6ff" font-size="12" letter-spacing="1.2">DEVELOPER</text>
+   <rect x="148" width="142" height="36" rx="18" fill="#211d40" stroke="#9a85ff" stroke-opacity=".75"/><text x="219" y="23" text-anchor="middle" fill="#d0c6ff" font-size="12" letter-spacing="1.2">BUILDER</text>
+   <rect x="302" width="174" height="36" rx="18" fill="#122c2b" stroke="#6be6b0" stroke-opacity=".7"/><text x="389" y="23" text-anchor="middle" fill="#b5f5d7" font-size="12" letter-spacing="1.1">HACKATHON ENTHUSIAST</text>
   </g>
  </g>
- <g fill="#8cecff"><circle cx="790" cy="72" r="2"/><circle cx="1080" cy="80" r="2"/><circle cx="1110" cy="290" r="2"/><circle cx="740" cy="270" r="2"/></g>
+ <g transform="translate(946 190)">
+  <circle r="172" fill="url(#halo)"/>
+  <g fill="none" stroke-linecap="round">
+   <ellipse rx="160" ry="52" transform="rotate(-25)" stroke="#72eaff" stroke-width="2" stroke-opacity=".75" stroke-dasharray="510 65">
+    <animateTransform attributeName="transform" type="rotate" from="-25" to="335" dur="24s" repeatCount="indefinite"/>
+   </ellipse>
+   <ellipse rx="148" ry="48" transform="rotate(55)" stroke="#a18cff" stroke-width="2" stroke-opacity=".7" stroke-dasharray="430 90">
+    <animateTransform attributeName="transform" type="rotate" from="55" to="-305" dur="19s" repeatCount="indefinite"/>
+   </ellipse>
+   <ellipse rx="174" ry="58" transform="rotate(112)" stroke="#73eaff" stroke-width="1.3" stroke-opacity=".36" stroke-dasharray="280 210">
+    <animateTransform attributeName="transform" type="rotate" from="112" to="472" dur="32s" repeatCount="indefinite"/>
+   </ellipse>
+  </g>
+  <g>
+   <circle r="102" fill="#36c8ec" opacity=".18" filter="url(#blur)"/>
+   <circle r="94" fill="url(#orb)" stroke="#c5fbff" stroke-opacity=".68" stroke-width="1.6">
+    <animate attributeName="r" values="91;96;91" dur="5s" repeatCount="indefinite"/>
+   </circle>
+   <path d="M-64 -37Q-24 -105 48 -64" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="9" stroke-linecap="round"/>
+   <circle cx="-38" cy="-48" r="9" fill="#fff" opacity=".58"/>
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="128" cy="-74" r="7" fill="#a6f6ff"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="-145" cy="60" r="5" fill="#b9a7ff"><animate attributeName="opacity" values="1;.25;1" dur="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="32" cy="166" r="4" fill="#7cf0d1"><animate attributeName="cy" values="160;170;160" dur="4s" repeatCount="indefinite"/></circle>
+ </g>
+ <g fill="#8cecff">
+  <circle cx="790" cy="72" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1090" cy="82" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1110" cy="300" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+  <circle cx="740" cy="276" r="2"><animate attributeName="opacity" values="1;.25;1" dur="3.8s" repeatCount="indefinite"/></circle>
+ </g>
+ <rect x="-420" y="0" width="260" height="390" fill="url(#shine)" opacity=".35" transform="skewX(-22)">
+  <animate attributeName="x" from="-420" to="1450" dur="9s" repeatCount="indefinite"/>
+ </rect>
 </g>
-<rect x=".75" y=".75" width="1198.5" height="378.5" rx="21" fill="none" stroke="#7bdff5" stroke-opacity=".35"/>
+<rect x=".8" y=".8" width="1198.4" height="388.4" rx="23" fill="none" stroke="url(#cyan)" stroke-opacity=".38"/>
 </svg>
