@@ -147,11 +147,16 @@ An idea exploring how technology can help reduce food waste and make resource sh
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/connect.svg" width="100%" alt="Animated contact panel with links to GitHub and Vorynexa"/>
+
+<br/><br/>
+
 <a href="https://github.com/Karan-sudo214">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+&nbsp;
 <a href="https://vorynexa.web.app">
-  <img src="https://img.shields.io/badge/Vorynexa-View%20project-172b43?style=for-the-badge&logo=googlechrome&logoColor=72e7f5" alt="Vorynexa"/>
+  <img src="https://img.shields.io/badge/Vorynexa-Explore%20the%20project-211d40?style=for-the-badge&logo=googlechrome&logoColor=72e7f5" alt="Vorynexa"/>
 </a>
 
 <br/><br/>
