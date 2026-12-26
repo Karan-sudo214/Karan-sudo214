@@ -45,7 +45,7 @@ I enjoy building practical software, exploring AI/ML, and turning early-stage id
 
 A platform concept that helps car owners book verified professional drivers to drive their own vehicles.
 
-\`Node.js\` \`Express\` \`Firebase\` \`JavaScript\`
+`Node.js` `Express` `Firebase` `JavaScript`
 
 [Explore repository →](https://github.com/Karan-sudo214/VahanSathi)
 
@@ -71,7 +71,7 @@ An AI-focused learning and placement-prep product concept for engineering studen
 
 A website project focused on presenting insurance and financial advisory services through a clear, professional experience.
 
-\`JavaScript\` \`Web Development\` \`AI Integration\`
+`JavaScript` `Web Development` `AI Integration`
 
 [Explore repository →](https://github.com/Karan-sudo214/secure-with-sushil)
 
