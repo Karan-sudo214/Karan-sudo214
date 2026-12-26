@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://github.com/Karan-sudo214">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=72E7F5&center=true&vCenter=true&width=760&lines=AI+%26+Machine+Learning+Student;Developer+%7C+Product+Builder;Turning+ideas+into+useful+software;Learn.+Build.+Improve.+Repeat." alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=72E7F5&center=true&vCenter=true&width=760&lines=BCA+First-Year+Student;Exploring+Artificial+Intelligence;Learning+Python+%26+Machine+Learning;Building+projects+and+growing+every+day." alt="Typing introduction"/>
 </a>
 
 <br/><br/>
@@ -22,14 +22,14 @@
 
 ## About
 
-Hey, I'm **Karan Madan** — a first-year B.Tech student in **Artificial Intelligence & Machine Learning** at **Delhi Technical Campus**.
+Hey! I'm **Karan Madan** — a **first-year BCA student**, currently exploring **Artificial Intelligence, Python, and Machine Learning**.
 
-I enjoy building practical software, exploring AI/ML, and turning early-stage ideas into working products. I learn best by shipping projects, collaborating with people, and taking on challenging problems.
+I'm at the beginning of my tech journey, curious about how technology works and excited to learn how AI can solve real-world problems. I enjoy exploring new tools, strengthening my programming fundamentals, and building projects as I grow.
 
-- Currently strengthening my foundations in **Python, programming, and machine learning**.
-- Interested in **AI-powered products, backend development, and problem solving**.
-- Enjoy participating in **hackathons** and building products with real-world use cases.
-- Always open to learning, building, and collaborating.
+- **Currently learning:** Python, programming fundamentals, Artificial Intelligence, and Machine Learning.
+- **Exploring:** AI-powered applications, web development, and problem solving.
+- **Goal:** Turn what I learn into practical projects and keep improving step by step.
+- Always open to learning, connecting, and collaborating with fellow learners.
 
 ---
 
