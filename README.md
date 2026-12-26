@@ -96,6 +96,10 @@ An idea exploring how technology can help reduce food waste and make resource sh
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/tech-orbit.svg" width="100%" alt="A 3D-inspired visual representing my learning and building mindset"/>
+
+<br/><br/>
+
 **Languages & development**
 
 <img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,express&theme=dark" alt="Programming and web technologies"/>
