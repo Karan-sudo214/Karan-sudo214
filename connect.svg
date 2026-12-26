@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e172b"/><stop offset="1" stop-color="#091622"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72e7f5"/><stop offset="1" stop-color="#a18cff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#44dff5" stop-opacity=".23"/><stop offset="1" stop-color="#44dff5" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8bdfff" stroke-opacity=".06"/></pattern>
+</defs>
+<rect x="1" y="1" width="1098" height="248" rx="22" fill="url(#bg)" stroke="#6bdff2" stroke-opacity=".32"/>
+<rect x="2" y="2" width="1096" height="246" rx="21" fill="url(#grid)"/>
+<circle cx="550" cy="125" r="300" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="550" y="54" text-anchor="middle" fill="#83eaf7" font-size="12" letter-spacing="4">LET'S BUILD SOMETHING</text>
+ <text x="550" y="91" text-anchor="middle" fill="#f1f6ff" font-size="27" font-weight="700">Have an idea? Let's connect.</text>
+ <text x="550" y="119" text-anchor="middle" fill="#aab9d1" font-size="14">Open to learning, collaboration and meaningful projects.</text>
+</g>
+<g>
+ <a href="https://github.com/Karan-sudo214" target="_blank">
+  <rect x="315" y="151" width="210" height="54" rx="14" fill="#14263a" stroke="#67e5f4" stroke-opacity=".8"/>
+  <rect x="315" y="151" width="210" height="54" rx="14" fill="none" stroke="#67e5f4" stroke-opacity=".45">
+   <animate attributeName="stroke-opacity" values=".2;.85;.2" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="420" y="184" text-anchor="middle" fill="#c5f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="650">GITHUB  ↗</text>
+ </a>
+ <a href="https://vorynexa.web.app" target="_blank">
+  <rect x="575" y="151" width="210" height="54" rx="14" fill="#211d40" stroke="#a18cff" stroke-opacity=".8"/>
+  <rect x="575" y="151" width="210" height="54" rx="14" fill="none" stroke="#a18cff" stroke-opacity=".45">
+   <animate attributeName="stroke-opacity" values=".2;.9;.2" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="680" y="184" text-anchor="middle" fill="#d4caff" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="650">VORYNEXA  ↗</text>
+ </a>
+</g>
+<g fill="#81eafa"><circle cx="100" cy="82" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1000" cy="175" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle></g>
+<text x="550" y="229" text-anchor="middle" fill="#72839f" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="2">CURIOUS MINDS  •  GOOD IDEAS  •  REAL BUILDS</text>
+</svg>
