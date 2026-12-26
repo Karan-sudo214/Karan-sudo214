@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/banner.svg" width="100%" alt="Karan Madan — AI and Machine Learning Student"/>
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/banner.gif" width="100%" alt="Karan Madan — animated 3D AI and Machine Learning profile banner"/>
 
 <br/>
 
@@ -147,7 +147,7 @@ An idea exploring how technology can help reduce food waste and make resource sh
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/connect.svg" width="100%" alt="Animated contact panel with links to GitHub and Vorynexa"/>
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/connect.gif" width="100%" alt="Animated contact panel for GitHub and Vorynexa"/>
 
 <br/><br/>
 
