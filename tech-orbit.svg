@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260">
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182b"/><stop offset="1" stop-color="#091522"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72e7f5"/><stop offset="1" stop-color="#9a8cff"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#d9ffff"/><stop offset=".25" stop-color="#61e4f5"/><stop offset=".7" stop-color="#3175b9"/><stop offset="1" stop-color="#18213d"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#8bdfff" stroke-opacity=".08"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect x="1" y="1" width="1098" height="258" rx="22" fill="url(#panel)" stroke="#5fdcf0" stroke-opacity=".28"/>
+<rect x="2" y="2" width="1096" height="256" rx="21" fill="url(#grid)"/>
+<circle cx="215" cy="132" r="92" fill="#28cde8" opacity=".12" filter="url(#soft)"/>
+<g transform="translate(215 130)">
+ <ellipse rx="138" ry="42" transform="rotate(-24)" fill="none" stroke="#62e6f5" stroke-width="1.5" stroke-opacity=".75"/>
+ <ellipse rx="138" ry="42" transform="rotate(54)" fill="none" stroke="#a08dff" stroke-width="1.5" stroke-opacity=".65"/>
+ <ellipse rx="138" ry="42" transform="rotate(112)" fill="none" stroke="#62e6f5" stroke-width="1" stroke-opacity=".35"/>
+ <circle r="58" fill="url(#core)" stroke="#b7f8ff" stroke-opacity=".6"/>
+ <path d="M-38 -18Q-8 -57 31 -30" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="106" cy="-67" r="6" fill="#72e7f5"/><circle cx="-120" cy="42" r="5" fill="#a08dff"/><circle cx="2" cy="139" r="4" fill="#72e7f5"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="430" y="66" fill="#8cecf7" font-size="13" letter-spacing="4">THE BUILDING BLOCKS</text>
+ <text x="430" y="105" fill="#f1f6ff" font-size="27" font-weight="700">Curiosity → Code → Product</text>
+ <text x="430" y="137" fill="#aab9d1" font-size="15">Learning by building, experimenting and iterating.</text>
+ <g transform="translate(430 166)">
+  <rect width="132" height="40" rx="10" fill="#10293a" stroke="#5edff2" stroke-opacity=".6"/>
+  <text x="66" y="25" fill="#b7f5ff" font-size="13" text-anchor="middle">PYTHON</text>
+  <rect x="146" width="132" height="40" rx="10" fill="#211d40" stroke="#9a8cff" stroke-opacity=".65"/>
+  <text x="212" y="25" fill="#d0c7ff" font-size="13" text-anchor="middle">AI / ML</text>
+  <rect x="292" width="132" height="40" rx="10" fill="#102c2b" stroke="#70e6b4" stroke-opacity=".6"/>
+  <text x="358" y="25" fill="#b4f5d6" font-size="13" text-anchor="middle">BUILDING</text>
+ </g>
+</g>
+<path d="M820 0V260" stroke="#7ddff0" stroke-opacity=".13"/>
+<g transform="translate(860 62)" font-family="Segoe UI,Arial,sans-serif">
+ <text fill="#8cecf7" font-size="12" letter-spacing="2">MINDSET</text>
+ <text y="39" fill="#f1f6ff" font-size="17" font-weight="600">Stay curious.</text>
+ <text y="65" fill="#f1f6ff" font-size="17" font-weight="600">Ship often.</text>
+ <text y="91" fill="#f1f6ff" font-size="17" font-weight="600">Keep improving.</text>
+ <circle cx="6" cy="130" r="3" fill="#72e7f5"/><circle cx="24" cy="130" r="3" fill="#9a8cff"/><circle cx="42" cy="130" r="3" fill="#70e6b4"/>
+</g>
+</svg>
