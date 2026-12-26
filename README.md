@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/banner.gif" width="100%" alt="Karan Madan — animated 3D AI and Machine Learning profile banner"/>
+<img src="https://raw.githubusercontent.com/Karan-sudo214/Karan-sudo214/main/banner.svg" width="100%" alt="Karan Madan — premium dimensional AI and Machine Learning profile banner"/>
 
 <br/>
 
